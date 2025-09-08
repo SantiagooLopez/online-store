@@ -1,0 +1,18 @@
+﻿# Node / frontend
+node_modules/
+dist/
+build/
+*.log
+.env
+
+# Java / Maven
+target/
+*.iml
+.idea/
+.project
+.settings/
+.classpath
+
+# SO
+.DS_Store
+Thumbs.db
