@@ -1,0 +1,103 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Store — Home</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="assets/img/logo.png" />
+  <meta name="description" content="Home de la tienda en línea: catálogo, membresías y pagos." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <img class="logo" src="assets/img/logo.png" alt="Logo" />
+        <span>Online Store</span>
+      </div>
+      <nav>
+        <a href="#features">Características</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contacto">Contacto</a>
+        <!-- Si tienes Swagger:
+        <a href="https://TU_HOST/api/swagger-ui/index.html" target="_blank">API</a>
+        -->
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Tu librería técnica, al instante</h1>
+        <p>Compra, gestiona membresías y sigue tus pedidos. Integrada con nuestro backend en la nube.</p>
+        <div class="cta">
+          <a class="btn primary" href="#catalogo">Ver Catálogo</a>
+          <a class="btn" href="#features">Saber más</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Características</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Catálogo de libros</h3>
+            <p>Explora títulos como Clean Architecture, DDD y más.</p>
+          </article>
+          <article class="card">
+            <h3>Membresías</h3>
+            <p>Tarjetas con saldo y estados gestionados desde el backend.</p>
+          </article>
+          <article class="card">
+            <h3>Pagos y órdenes</h3>
+            <p>Flujo de compra con órdenes, ítems, inventario y pagos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section alt">
+      <div class="container">
+        <h2>Catálogo destacado</h2>
+        <div class="grid-3">
+          <article class="product">
+            <h4>Clean Architecture</h4>
+            <p>Robert C. Martin</p>
+            <a class="btn small" href="#">Ver</a>
+          </article>
+          <article class="product">
+            <h4>Domain-Driven Design</h4>
+            <p>Eric Evans</p>
+            <a class="btn small" href="#">Ver</a>
+          </article>
+          <article class="product">
+            <h4>Refactoring</h4>
+            <p>Martin Fowler</p>
+            <a class="btn small" href="#">Ver</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2>Contacto</h2>
+        <p>¿Dudas o soporte? Escríbenos a <a href="mailto:soporte@tutienda.com">soporte@tutienda.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Online Store. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script>
+    // opcional: año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
